@@ -1,0 +1,17 @@
+.section-tabs{
+  display:flex;
+  border-bottom:1px solid var(--border);
+}
+
+.tab-btn{
+  width:100%;
+  border:none;
+  padding:12px;
+  background:rgba(232,114,26,0.12);
+  color:var(--gold);
+  border-bottom:2px solid var(--saffron);
+  font-family:'Cinzel',serif;
+  font-size:0.78rem;
+  letter-spacing:2px;
+}
+.tables-grid::-webkit-scrollbar-thumb{background:var(--border);}
